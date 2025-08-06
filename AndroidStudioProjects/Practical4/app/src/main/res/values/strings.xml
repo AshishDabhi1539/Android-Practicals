@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Practical4</string>
+    <string name="hello_world">Hello World!</string>
+    <string name="click_me">Click Me</string>
+    <string name="please_wait">Please wait...</string>
+    <string name="icon_button">Icon Button</string>
+    <string name="hello_android">Hello Android!</string>
+    <string name="icon_button_clicked">Icon Button Clicked</string>
+</resources>

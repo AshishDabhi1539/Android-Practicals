@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/iphone"
+    tools:context=".SignUp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/nested_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp" >
+
+            <TextView
+                android:id="@+id/text1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Sign Up"
+                android:textColor="#FFD180"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/edit_text1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_fname"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <!--<EditText
+                android:id="@+id/edit_text2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_mname"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/edit_text3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_lname"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+-->
+            <EditText
+                android:id="@+id/edit_text_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_email"
+                android:importantForAutofill="no"
+                android:inputType="textEmailAddress"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/edit_text_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_password"
+                android:importantForAutofill="no"
+                android:inputType="textPassword"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/edit_text_confirm_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/confirm_password"
+                android:importantForAutofill="no"
+                android:inputType="textPassword"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/edit_text4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/mobile_no"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <!--<EditText
+                android:id="@+id/edit_text_enrollment_no"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_enrollment_no"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/text3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:minHeight="46dp"
+                    android:text="@string/gender"
+                    android:textColor="#E8EAF6"
+                    android:textSize="18sp"
+                    tools:ignore="TextContrastCheck" />
+
+                <RadioGroup
+                    android:id="@+id/radio_group_gender"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:minHeight="46dp">
+
+                    <RadioButton
+                        android:id="@+id/radio_male"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="9dp"
+                        android:text="@string/male"
+                        android:textSize="19sp"
+                        android:textColor="#F2F1F1"
+                        tools:ignore="TextContrastCheck" />
+
+                    <RadioButton
+                        android:id="@+id/radio_female"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="9dp"
+                        android:text="@string/female"
+                        android:textSize="19sp"
+                        android:textColor="#F2F1F1"
+                        tools:ignore="TextContrastCheck" />
+                </RadioGroup>
+
+            </LinearLayout>
+
+            <!--<EditText
+                android:id="@+id/edit_text_dob"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_date_of_birth"
+                android:importantForAutofill="no"
+                android:inputType="date"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/edit_text_address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_address"
+                android:importantForAutofill="no"
+                android:inputType="textPostalAddress"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/edit_text_country"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_country"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/edit_text_state"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_state"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/edit_text_city"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_city"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />
+
+            <RadioGroup
+                android:id="@+id/radio_group_hosteler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/radio_hosteler_yes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="9dp"
+                    android:text="@string/hosteler"
+                    android:textSize="18sp"
+                    android:textColor="#E8EAF6"
+                    tools:ignore="TextContrastCheck" />
+
+                <RadioButton
+                    android:id="@+id/radio_hosteler_no"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="9dp"
+                    android:text="@string/non_hosteler"
+                    android:textSize="18sp"
+                    android:textColor="#E8EAF6"
+                    tools:ignore="TextContrastCheck" />
+            </RadioGroup>
+
+            &lt;!&ndash;<EditText
+                android:id="@+id/edit_text_blood_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_blood_group"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:background="@drawable/custom_spinner_background"
+                android:layout_marginTop="2dp"
+                android:padding="8dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />&ndash;&gt;
+
+            <Spinner
+                android:id="@+id/spinner_class5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:background="@drawable/custom_spinner_background"
+                android:layout_marginTop="2dp"
+                android:padding="8dp"
+                android:popupBackground="#E6202649" />
+
+            &lt;!&ndash;<EditText
+                android:id="@+id/edit_text_department"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_department"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />&ndash;&gt;
+
+            <Spinner
+                android:id="@+id/spinner_class2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:background="@drawable/custom_spinner_background"
+                android:layout_marginTop="2dp"
+                android:padding="8dp"
+                android:popupBackground="#E6202649" />
+
+            &lt;!&ndash;<EditText
+                android:id="@+id/edit_text_course"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_course"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />&ndash;&gt;
+
+            <Spinner
+                android:id="@+id/spinner_class3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:background="@drawable/custom_spinner_background"
+                android:layout_marginTop="2dp"
+                android:padding="8dp"
+                android:popupBackground="#E6202649" />
+
+            &lt;!&ndash;<EditText
+                android:id="@+id/edit_text_semester"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_semester"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:minHeight="48dp"
+                android:textColorHint="#E8EAF6"
+                tools:ignore="TextContrastCheck" />&ndash;&gt;
+
+            <Spinner
+                android:id="@+id/spinner_class4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:background="@drawable/custom_spinner_background"
+                android:layout_marginTop="2dp"
+                android:padding="8dp"
+                android:popupBackground="#E6202649" />
+
+            <Spinner
+                android:id="@+id/spinner_class1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:background="@drawable/custom_spinner_background"
+                android:layout_marginTop="2dp"
+                android:padding="8dp"
+                android:popupBackground="#E6202649" /> &lt;!&ndash; Optional: Set the dropdown background color &ndash;&gt;-->
+
+
+            <Button
+                android:id="@+id/button1"
+                android:layout_width="156dp"
+                android:layout_height="70dp"
+                android:textSize="25sp"
+                android:layout_marginTop="15dp"
+                android:backgroundTint="#A7BC86"
+                android:textColor="#616161"
+                android:text="@string/submit"
+                android:layout_gravity="center_horizontal" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

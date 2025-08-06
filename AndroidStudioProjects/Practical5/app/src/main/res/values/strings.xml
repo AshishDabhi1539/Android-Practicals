@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Practical 5</string>
+    <string name="please_check_logcat">Please Check Logcat.!!!</string>
+</resources>

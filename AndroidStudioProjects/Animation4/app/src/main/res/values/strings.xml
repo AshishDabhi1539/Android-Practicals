@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Animation4</string>
+    <string name="enter_text_here">Enter Text Here</string>
+    <string name="click_me">Click ME</string>
+    <string name="vector_image">Vector Image</string>
+    <string name="back_img">back_img</string>
+    <string name="please_wait">Please Wait…</string>
+    <string name="splash_icon">Splash Icon</string>
+    <string name="blue">Blue</string>
+    <string name="green">Green</string>
+    <string name="red">Red</string>
+    <string name="yellow">Yellow</string>
+</resources>

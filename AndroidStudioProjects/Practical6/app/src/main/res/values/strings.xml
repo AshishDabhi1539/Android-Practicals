@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Sign In_Up</string>
+    <string name="email">email</string>
+    <string name="password">password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="don_t_have_an_account_sign_up">don\'t have an account Sign Up</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="enter_fname">Enter Fname</string>
+    <string name="enter_mname">Enter Mname</string>
+    <string name="enter_lname">Enter Lname</string>
+    <string name="submit">Submit</string>
+    <string name="enter_mo">Enter Mo</string>
+    <string name="sign_up1">Sign Up</string>
+    <string name="sign_in1">Sign In</string>
+</resources>
